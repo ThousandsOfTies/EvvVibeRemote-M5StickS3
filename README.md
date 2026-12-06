@@ -1,5 +1,25 @@
-# VibeRemote · M5StickS3
+# EvvVibeRemote-M5StickS3
 
+## Embedded Workbench
+
+This Product is based on [`GarVibeRemote-M5StickS3`](https://github.com/ThousandsOfTies/GarVibeRemote-M5StickS3).
+`product.json` pins the existing application, board and shared tools through
+Git submodules. The Product keeps the board profile and wiring used by the
+original deployment and simulation tools.
+
+Clone with submodules and install the Embedded Workbench Python package.
+From the Product root, use:
+
+```sh
+git submodule update --init --recursive
+evv product validate
+evv product build
+evv product build --for simulation
+```
+
+These build commands produce local artifacts. See the original Product instructions below for environment prerequisites and deployment.
+
+## VibeRemote · M5StickS3
 <p align="center">
   <img src="docs/images/viberemote-cover-v3.png" alt="VibeRemote — M5StickS3を手に持ち、AIの状態確認と質問への回答を行う利用イメージ" width="360">
   <br><sub>利用イメージ（AI生成）。実機の外観・画面表示とは一部異なります。</sub>

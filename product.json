@@ -36,5 +36,9 @@
   "launch": {
     "entrypoint": "firmware/sticks3/src/main.cpp",
     "simulation": "simulation/host-server.cjs"
+  },
+  "evv": {
+    "target_build": "scripts/product-target-build.py",
+    "simulation_build": "scripts/product-sim-build.py"
   }
 }
