@@ -28,6 +28,7 @@ def source_hash():
     files=[APP/'src'/name for name in ('codexBridge.ts','codexInteraction.ts','codexChatQuestions.ts','codexSessions.ts','codexStatus.ts','protocol.ts')]
     files+=[ROOT/'config/connection-node/package-lock.json', ROOT/'transports/ble/profile.json']
     files+=[ROOT/'scripts'/name for name in ('device_bridge.cjs','device_protocol.cjs','simulator_feed.cjs','pc_config.cjs','ble_port.cjs','voice_receiver.cjs','speech_recognizer.cjs','ima_adpcm.cjs')]
+    files.extend(APP/'pc'/name for name in ('pc_config.cjs','device_protocol.cjs','simulator_feed.cjs'))
     for path in files:digest.update(path.name.encode());digest.update(path.read_bytes())
     return digest.hexdigest()
 
