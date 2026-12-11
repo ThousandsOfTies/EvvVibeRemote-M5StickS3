@@ -39,6 +39,11 @@
   },
   "evv": {
     "target_build": "scripts/product-target-build.py",
-    "simulation_build": "scripts/product-sim-build.py"
+    "simulation_build": ["scripts/product-sim-build.py", "--evv"],
+    "simulator": {
+      "run": ["artifacts/evv/simulation/files/host/host-server.cjs", "--port", "8774", "--voice-test"],
+      "health_url": "http://127.0.0.1:8774/health",
+      "test": "scripts/evv-sim-test.py"
+    }
   }
 }

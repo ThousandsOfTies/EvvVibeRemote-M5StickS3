@@ -17,7 +17,13 @@ evv product build
 evv product build --for simulation
 ```
 
-Both builds use `artifacts/from-codespace` for their output. See the original
+WebPanel は `evv product sim start` から [localhost:8774](http://127.0.0.1:8774/) で
+開けます。Linux / WSL の管理モードでは `evv product sim test` と
+`evv product sim stop` を使えます。Windows では `evv product sim run` で前面起動できます。
+シミュレーターは同じ DeviceApplication を WASM で実行し、テスト用の応答だけを扱います。
+WASM は `artifacts/evv/simulation/` に出力されます。実機用のフラッシュ成果物は別のパスです。
+
+The target build writes to `artifacts/from-codespace`. See the original
 Product instructions below for environment prerequisites and deployment.
 
 ## VibeRemote · M5StickS3
